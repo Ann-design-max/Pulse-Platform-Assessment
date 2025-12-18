@@ -19,7 +19,7 @@ export default function TestAPI() {
 
   return<div>
     <div>
-    <h2>Assets</h2>
+    <h2>All Assets</h2>
     {data.map(asset => (
       <div key={asset.id}>
         <strong>{asset.symbol}</strong> — {asset.name}
